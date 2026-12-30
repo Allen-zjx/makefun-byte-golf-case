@@ -1,0 +1,1 @@
+require('fs').writeFileSync(process.env.MAKEFUN_OUTPUT_DIR+'/'+require('fs').readdirSync(process.env.MAKEFUN_INPUT_DIR)[0].slice(0,-2)+'out',require('fs').readFileSync(process.env.MAKEFUN_INPUT_DIR+'/'+require('fs').readdirSync(process.env.MAKEFUN_INPUT_DIR)[0]).map(_=>_^32*(26>(_|32)-97>>>0)));
